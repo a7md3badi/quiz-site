@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Test Your Knowledge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-brain"></i> QuizMaster
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to QuizMaster</h1>
+            <p>Test your knowledge with our fun and challenging quizzes!</p>
+            <button class="cta-btn" onclick="startQuiz()">Start Quiz Now</button>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-container" id="quizContainer" style="display: none;">
+        <div class="quiz-header">
+            <h2 id="questionTitle">Question 1 of 5</h2>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+        <div class="question-card">
+            <h3 id="question"></h3>
+            <div class="options" id="options"></div>
+            <button class="next-btn" id="nextBtn" onclick="nextQuestion()" style="display: none;">Next Question</button>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results" id="results" style="display: none;">
+        <div class="results-card">
+            <i class="fas fa-trophy"></i>
+            <h2 id="finalScore"></h2>
+            <p id="scoreMessage"></p>
+            <table class="score-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Score</th>
+                        <th>Max Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>General Knowledge</td>
+                        <td id="score">0</td>
+                        <td>5</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div id="wrongAnswers"></div>
+            <button class="restart-btn" onclick="restartQuiz()">Take Quiz Again</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 QuizMaster. All rights reserved. | Created for educational purposes.</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>
